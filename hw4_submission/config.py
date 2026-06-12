@@ -1,1 +1,0 @@
-path_db = 'db/Homeworks.db'
